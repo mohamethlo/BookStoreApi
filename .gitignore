@@ -1,0 +1,10 @@
+type nul > .gitignore
+```
+
+Ouvrez `.gitignore` et collez :
+```
+bin/
+obj/
+*.user
+.vs/
+appsettings.Development.json
